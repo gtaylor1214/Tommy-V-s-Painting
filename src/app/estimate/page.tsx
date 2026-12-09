@@ -33,10 +33,7 @@ export default function EstimatePage() {
               <li className="flex items-start gap-3">
                 <ClockIcon aria-hidden="true" className="mt-1 size-5 shrink-0 text-accent-text" />
                 <span>
-                  Hours:{" "}
-                  <span className="rounded-full bg-surface px-2 py-0.5 font-heading text-[13px] font-semibold text-accent-text">
-                    [Client to provide]
-                  </span>
+                  Hours: {site.hours}. Texts and estimate requests are welcome anytime.
                 </span>
               </li>
             </ul>

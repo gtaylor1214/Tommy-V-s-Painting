@@ -32,6 +32,14 @@ const business = {
   image: `${site.url}/og/home.jpg`,
   founder: { "@type": "Person", name: site.owner },
   address: { "@type": "PostalAddress", addressRegion: "CO", addressCountry: "US" },
+  openingHoursSpecification: [
+    {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      opens: "08:00",
+      closes: "17:00",
+    },
+  ],
   areaServed: { "@type": "City", name: "Grand Junction", containedInPlace: { "@type": "State", name: "Colorado" } },
   makesOffer: services.map((s) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: s.title } })),
 };

@@ -1,6 +1,6 @@
 // Adapted from the 21st.dev "Footer column" component (MVPBlocks), restyled with project tokens.
 import Link from "next/link";
-import { MailIcon, MapPinIcon, MessageSquareIcon, PhoneIcon } from "lucide-react";
+import { ClockIcon, MailIcon, MapPinIcon, MessageSquareIcon, PhoneIcon } from "lucide-react";
 import { navLinks, services, site } from "@/lib/site";
 import { SmsLink } from "./sms-link";
 import { BrandStripe, Logo } from "./logo";
@@ -10,6 +10,7 @@ const contactInfo = [
   { icon: MessageSquareIcon, text: "Text us", href: "sms" },
   { icon: MailIcon, text: site.email, href: `mailto:${site.email}` },
   { icon: MapPinIcon, text: site.region },
+  { icon: ClockIcon, text: site.hours },
 ];
 
 export function Footer() {

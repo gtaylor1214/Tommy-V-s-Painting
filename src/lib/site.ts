@@ -6,6 +6,7 @@ export const site = {
   phoneHref: "tel:+13037176987",
   email: "tommyvrielynck@gmail.com",
   region: "Grand Junction, Colorado area",
+  hours: "Mon to Fri, 8 AM to 5 PM",
   description:
     "Interior and exterior house repaints in the Grand Junction, Colorado area, plus cabinets, custom homes, decks, sheds and more. Request a free estimate from Tommy V's Painting.",
 };
