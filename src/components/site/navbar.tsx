@@ -9,7 +9,7 @@ import { AnimatePresence, MotionConfig, motion } from "motion/react";
 import { MenuIcon, PhoneIcon, XIcon, ArrowRightIcon, MessageSquareIcon } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { buttonVariants } from "@/components/ui/button";
-import { navLinks, site, smsHref } from "@/lib/site";
+import { navLinks, site, smsForPath } from "@/lib/site";
 import { Logo } from "./logo";
 
 const EASE = [0.16, 1, 0.3, 1] as const;
@@ -157,7 +157,7 @@ export function NavBar() {
                     <a href={site.phoneHref} className={buttonVariants({ variant: "outline" })}>
                       <PhoneIcon aria-hidden="true" className="size-4" /> Call {site.phoneDisplay}
                     </a>
-                    <a href={smsHref()} className={buttonVariants({ variant: "outline" })}>
+                    <a href={smsForPath(pathname)} className={buttonVariants({ variant: "outline" })}>
                       <MessageSquareIcon aria-hidden="true" className="size-4" /> Text us
                     </a>
                   </div>

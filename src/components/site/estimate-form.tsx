@@ -10,7 +10,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { cn } from "@/lib/utils";
-import { services, site, smsHref } from "@/lib/site";
+import { pageSms, services, site, smsHref } from "@/lib/site";
 
 type Status = "idle" | "pending" | "success" | "error";
 
@@ -64,7 +64,7 @@ export function EstimateForm({ defaultService }: { defaultService?: string }) {
         <h2 className="text-h2">Thanks, your request is in</h2>
         <p className="max-w-md text-muted-foreground">
           We&apos;ll get back to you soon. If it&apos;s easier, you can also text photos of the project to{" "}
-          <a href={smsHref("Hi, here are photos for my estimate request.")} className="font-medium text-accent-text underline underline-offset-4">
+          <a href={smsHref(pageSms["/estimate/"])} className="font-medium text-accent-text underline underline-offset-4">
             {site.phoneDisplay}
           </a>
           .
@@ -244,7 +244,7 @@ export function ContactDetails() {
         </a>
       </li>
       <li>
-        <a href={smsHref()} className="flex min-h-11 items-center gap-4 rounded-md no-underline">
+        <a href={smsHref(pageSms["/estimate/"])} className="flex min-h-11 items-center gap-4 rounded-md no-underline">
           <span className="flex size-12 items-center justify-center rounded-full bg-surface text-accent-text">
             <MessageSquareIcon aria-hidden="true" className="size-5" />
           </span>

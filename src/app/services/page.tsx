@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRightIcon, CheckIcon, CameraIcon } from "lucide-react";
+import { ArrowRightIcon, CheckIcon, CameraIcon, MessageSquareIcon } from "lucide-react";
 import { buttonVariants } from "@/components/ui/button";
 import { PageHeader } from "@/components/site/page-header";
 import { ServiceIcon } from "@/components/site/service-icon";
@@ -8,7 +8,7 @@ import { Reveal } from "@/components/site/reveal";
 import { CtaBand } from "@/components/site/sections/cta-band";
 import { Process } from "@/components/site/sections/process";
 import { pageMeta } from "@/lib/seo";
-import { services } from "@/lib/site";
+import { services, smsHref } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
 export const metadata = pageMeta({
@@ -64,10 +64,16 @@ export default function ServicesPage() {
                   </li>
                 ))}
               </ul>
-              <Link href={`/estimate/?service=${s.key}`} className={buttonVariants({ className: "w-fit" })}>
-                Get an estimate
-                <ArrowRightIcon aria-hidden="true" className="size-4" />
-              </Link>
+              <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+                <Link href={`/estimate/?service=${s.key}`} className={buttonVariants({ className: "w-fit" })}>
+                  Get an estimate
+                  <ArrowRightIcon aria-hidden="true" className="size-4" />
+                </Link>
+                <a href={smsHref(s.sms)} className={buttonVariants({ variant: "outline", className: "w-fit" })}>
+                  <MessageSquareIcon aria-hidden="true" className="size-4" />
+                  Text us about this
+                </a>
+              </div>
             </Reveal>
             <Reveal delay={80}>
               <ClientPlaceholder className={cn("aspect-[4/3] rounded-[var(--radius-image)]", i % 2 === 0 && "bg-background")}>

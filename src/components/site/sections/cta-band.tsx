@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { ArrowRightIcon, MessageSquareIcon, PhoneIcon } from "lucide-react";
 import { buttonVariants } from "@/components/ui/button";
-import { site, smsHref } from "@/lib/site";
+import { site } from "@/lib/site";
+import { SmsLink } from "../sms-link";
 import { Sunburst } from "../sunburst";
 import { Reveal } from "../reveal";
 
@@ -36,10 +37,10 @@ export function CtaBand({
                 <PhoneIcon aria-hidden="true" />
                 {site.phoneDisplay}
               </a>
-              <a href={smsHref()} className={buttonVariants({ variant: "outline", size: "lg", className: "border-foreground/30 bg-white/70 hover:bg-white" })}>
+              <SmsLink className={buttonVariants({ variant: "outline", size: "lg", className: "border-foreground/30 bg-white/70 hover:bg-white" })}>
                 <MessageSquareIcon aria-hidden="true" />
                 Text us
-              </a>
+              </SmsLink>
             </div>
           </div>
         </Reveal>
