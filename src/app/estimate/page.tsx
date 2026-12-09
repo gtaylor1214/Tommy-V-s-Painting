@@ -19,7 +19,7 @@ export default function EstimatePage() {
       <PageHeader
         eyebrow="Free estimate"
         title="Get a free estimate"
-        intro="Tell us a little about your project and Tommy will be in touch. Prefer to talk? Call or text anytime."
+        intro="Tell us a little about your project and we'll be in touch. Prefer to talk? Call or text anytime."
       />
       <section className="pb-16 lg:pb-24" aria-label="Estimate request">
         <div className="container-site grid grid-cols-1 gap-12 lg:grid-cols-[1fr_1.6fr] lg:gap-16">

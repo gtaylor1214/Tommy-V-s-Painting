@@ -7,9 +7,9 @@ import { pageMeta } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export const metadata = pageMeta({
-  title: "About Tommy Vrielynck | Tommy V's Painting, Grand Junction",
+  title: "About Us | Tommy V's Painting, Grand Junction",
   description:
-    "Meet Tommy Vrielynck, owner of Tommy V's Painting. Builder-grade house painting for Grand Junction homeowners, and you deal with Tommy directly.",
+    "Tommy V's Painting is a locally owned, owner-run house painting business in Grand Junction, CO. Repaints first, done with careful prep.",
   path: "/about/",
   og: "about",
 });
@@ -17,8 +17,8 @@ export const metadata = pageMeta({
 const values = [
   {
     icon: HandshakeIcon,
-    title: "You deal with Tommy",
-    body: "No call center and no hand-offs. The person who gives you the estimate is the person who paints your home.",
+    title: "Owner-run",
+    body: "No call center and no hand-offs. The people who give you the estimate are the people who paint your home.",
   },
   {
     icon: HomeIcon,
@@ -35,24 +35,24 @@ const values = [
 export default function AboutPage() {
   return (
     <>
-      <PageHeader eyebrow="About Tommy" title="Meet Tommy V" intro={`Tommy V's Painting is owned and run by ${site.owner} in the ${site.region}.`} />
+      <PageHeader title="About us" intro={`Tommy V's Painting is owned and run by ${site.owner} in the ${site.region}.`} />
       <section className="pb-16 lg:pb-24">
         <div className="container-site grid grid-cols-1 items-start gap-12 lg:grid-cols-2 lg:gap-16">
           <Reveal>
             <ClientPlaceholder className="aspect-[4/5] max-h-[560px] rounded-[var(--radius-image)]">
               <UserIcon aria-hidden="true" className="size-10 text-accent-text" />
-              <span className="font-heading text-[17px] font-semibold text-foreground">Photo of Tommy</span>
+              <span className="font-heading text-[17px] font-semibold text-foreground">Photo of Tommy or the crew</span>
             </ClientPlaceholder>
           </Reveal>
           <Reveal delay={80} className="flex flex-col gap-6">
-            <h2 className="text-h2">Painting homes the way he&apos;d want his own painted</h2>
+            <h2 className="text-h2">Painting homes the way we&apos;d want our own painted</h2>
             <p className="text-muted-foreground">
-              Much of Tommy&apos;s work has been painting new homes for builders. Now he&apos;s taking on more work directly for
-              homeowners: interiors and exteriors, cabinets, decks and fences, and finishing remodels.
+              We&apos;ve painted plenty of custom homes and new builds. Today most of our work is repainting homes people already live
+              in, inside and out, along with cabinets, decks, sheds, fences and remodels.
             </p>
             <p className="text-muted-foreground">
-              Homeowners get a painter who shows up, communicates clearly and treats their home with care. And because Tommy
-              runs the business himself, you always know who to call.
+              You get painters who show up, communicate clearly and treat your home with care. And because the business is
+              owner-run, you always know who to call.
             </p>
             <ClientPlaceholder className="items-start text-left" label="Client to provide: Tommy's story">
               <span>

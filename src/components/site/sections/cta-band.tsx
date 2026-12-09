@@ -7,7 +7,7 @@ import { Reveal } from "../reveal";
 
 export function CtaBand({
   title = "Ready for a fresh coat?",
-  body = "Tell us about your project and get a free estimate. Prefer to talk? Call or text Tommy.",
+  body = "Tell us about your project and get a free estimate. Prefer to talk? Call or text us.",
 }: {
   title?: string;
   body?: string;

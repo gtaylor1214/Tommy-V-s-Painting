@@ -63,8 +63,8 @@ export function EstimateForm({ defaultService }: { defaultService?: string }) {
         <CheckCircle2Icon aria-hidden="true" className="size-12 text-accent-text" />
         <h2 className="text-h2">Thanks, your request is in</h2>
         <p className="max-w-md text-muted-foreground">
-          Tommy will get back to you soon. If it&apos;s easier, you can also text photos of the project to{" "}
-          <a href={smsHref("Hi Tommy, here are photos for my estimate request.")} className="font-medium text-accent-text underline underline-offset-4">
+          We'll get back to you soon. If it&apos;s easier, you can also text photos of the project to{" "}
+          <a href={smsHref("Hi, here are photos for my estimate request.")} className="font-medium text-accent-text underline underline-offset-4">
             {site.phoneDisplay}
           </a>
           .
@@ -186,7 +186,7 @@ export function EstimateForm({ defaultService }: { defaultService?: string }) {
           <option>Google search</option>
           <option>Saw the truck or a yard sign</option>
           <option>Facebook or Nextdoor</option>
-          <option>Worked with Tommy before</option>
+          <option>Worked with us before</option>
           <option>Builder or contractor</option>
           <option>Something else</option>
         </select>

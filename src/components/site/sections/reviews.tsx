@@ -7,7 +7,7 @@ import { SectionHeading } from "../section-heading";
 const samples = [
   {
     quote:
-      "Sample review: Tommy repainted the whole outside of our house and the prep work was unreal. Every crack caulked, every loose bit scraped. Two summers later it still looks brand new.",
+      "Sample review: They repainted the whole outside of our house and the prep work was unreal. Every crack caulked, every loose bit scraped. Two summers later it still looks brand new.",
     name: "Sample Customer A",
     job: "Exterior repaint",
   },
@@ -17,17 +17,17 @@ const samples = [
     job: "Interior repaint",
   },
   {
-    quote: "Sample review: He talked us out of a color that would have looked awful in our light. So glad we listened.",
+    quote: "Sample review: They talked us out of a color that would have looked awful in our light. So glad we listened.",
     name: "Sample Customer C",
     job: "Interior repaint",
   },
   {
-    quote: "Sample review: Our kitchen cabinets look like we bought new ones. Smooth, no brush marks, and he finished when he said he would.",
+    quote: "Sample review: Our kitchen cabinets look like we bought new ones. Smooth, no brush marks, and they finished when they said they would.",
     name: "Sample Customer D",
     job: "Cabinet painting",
   },
   {
-    quote: "Sample review: We had Tommy do our new build and then hired him again for the deck and shed. Easy to work with every time.",
+    quote: "Sample review: They painted our new build and we hired them again for the deck and shed. Easy to work with every time.",
     name: "Sample Customer E",
     job: "New build, deck and shed",
   },

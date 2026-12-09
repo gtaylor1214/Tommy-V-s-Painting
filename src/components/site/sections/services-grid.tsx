@@ -15,7 +15,7 @@ export function ServicesGrid() {
         <SectionHeading
           id="services-title"
           title="Repaints are what we do best"
-          intro="Most of Tommy's work is repainting homes that families already live in, inside and out. He also takes on custom homes, new builds, cabinets, decks, sheds and plenty of small jobs."
+          intro="Most of our work is repainting homes that families already live in, inside and out. We also take on custom homes, new builds, cabinets, decks, sheds and plenty of small jobs."
         />
 
         <div className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-2">
@@ -48,7 +48,7 @@ export function ServicesGrid() {
                   ))}
                 </ul>
                 <span className="mt-auto flex items-center gap-2 pt-2 font-heading text-[16px] font-semibold">
-                  See how Tommy does it
+                  See how we do it
                   <ArrowRightIcon aria-hidden="true" className="size-4 transition-transform duration-300 group-hover:translate-x-1" />
                 </span>
               </Link>

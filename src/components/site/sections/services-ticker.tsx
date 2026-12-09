@@ -26,7 +26,7 @@ export function ServicesTicker() {
     </ul>
   );
   return (
-    <section aria-label="What Tommy paints" className="marquee mt-3 overflow-hidden py-5 sm:mt-4">
+    <section aria-label="What we paint" className="marquee mt-3 overflow-hidden py-5 sm:mt-4">
       <div className="marquee-track flex w-max">
         {row(false)}
         {row(true)}

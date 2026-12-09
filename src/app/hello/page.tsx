@@ -36,7 +36,7 @@ export default function HelloPage() {
             <a href={site.phoneHref} className={buttonVariants({ size: "lg", variant: "navy" })}>
               <PhoneIcon aria-hidden="true" /> Call
             </a>
-            <a href={smsHref("Hi Tommy, I saw your truck and I'd like an estimate.")} className={buttonVariants({ size: "lg", variant: "outline" })}>
+            <a href={smsHref("Hi, I saw your truck and I'd like an estimate.")} className={buttonVariants({ size: "lg", variant: "outline" })}>
               <MessageSquareIcon aria-hidden="true" /> Text
             </a>
           </div>

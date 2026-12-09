@@ -47,7 +47,7 @@ export function Hero() {
               .
             </h1>
             <p className="hero-in max-w-lg text-[19px] leading-[30px] text-white/85" style={{ animationDelay: "180ms" }}>
-              Interior and exterior repaints for Grand Junction homes, done by Tommy himself. Careful prep, clean lines and a tidy house at the end of
+              Interior and exterior repaints for Grand Junction homes, from a local, owner-run crew. Careful prep, clean lines and a tidy house at the end of
               every day. Custom homes, cabinets, decks and sheds too.
             </p>
             <div className="hero-in flex flex-col gap-3 sm:flex-row sm:flex-wrap" style={{ animationDelay: "270ms" }}>
@@ -70,7 +70,7 @@ export function Hero() {
             >
               <MessageSquareIcon aria-hidden="true" className="size-5 text-primary" />
               <span>
-                Prefer texting? <span className="underline underline-offset-4 group-hover:no-underline">Text Tommy a few photos</span>
+                Prefer texting? <span className="underline underline-offset-4 group-hover:no-underline">Text us a few photos</span>
               </span>
             </a>
           </div>

@@ -2,7 +2,7 @@ import { HandshakeIcon, HomeIcon, MapPinIcon, PaintRollerIcon } from "lucide-rea
 import { Reveal } from "../reveal";
 
 const items = [
-  { icon: HandshakeIcon, title: "You deal with Tommy", body: "The owner quotes it, paints it and answers the phone." },
+  { icon: HandshakeIcon, title: "Owner-run", body: "No call center. You deal with the people doing the work." },
   { icon: PaintRollerIcon, title: "Prep comes first", body: "Floors covered, holes patched, edges cut by hand." },
   { icon: HomeIcon, title: "Repaints are the focus", body: "Homes people live in, treated that way." },
   { icon: MapPinIcon, title: "Local to the valley", body: "Based in Grand Junction, serving the surrounding area." },
