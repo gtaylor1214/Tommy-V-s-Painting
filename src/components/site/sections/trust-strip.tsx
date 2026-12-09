@@ -4,7 +4,7 @@ import { Reveal } from "../reveal";
 const items = [
   { icon: HandshakeIcon, title: "Owner-run", body: "No call center. You deal with the people doing the work." },
   { icon: PaintRollerIcon, title: "Prep comes first", body: "Floors covered, holes patched, edges cut by hand." },
-  { icon: HomeIcon, title: "Repaints are the focus", body: "Homes people live in, treated that way." },
+  { icon: HomeIcon, title: "Custom-home finish", body: "The standard we hold on new builds, in your home." },
   { icon: MapPinIcon, title: "Local to the valley", body: "Based in Grand Junction, serving the surrounding area." },
 ];
 

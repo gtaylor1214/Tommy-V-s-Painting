@@ -24,7 +24,7 @@ export default function ServicesPage() {
     <>
       <PageHeader
         title="House painting services"
-        intro="Repainting lived-in homes is the heart of the business. We also paint custom homes and new builds, cabinets, decks, sheds, fences and the small jobs in between."
+        intro="Interior and exterior repaints for the homes people live in, done to the standard we hold on custom homes and new builds. Cabinets, decks, sheds, fences and the small jobs in between too."
       />
       <nav aria-label="Services on this page" className="container-site -mt-8 mb-8">
         <ul className="flex flex-wrap gap-2">

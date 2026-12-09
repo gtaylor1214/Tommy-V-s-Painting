@@ -25,8 +25,8 @@ export function ServicesGrid() {
       <div className="container-site">
         <SectionHeading
           id="services-title"
-          title="Repaints are what we do best"
-          intro="Most of our work is repainting homes that families already live in, inside and out. We also take on custom homes, new builds, cabinets, decks, sheds and plenty of small jobs."
+          title="Repaints, done to a custom-home standard"
+          intro="We've painted plenty of custom homes and new builds. Now we bring that same care and finish to repainting the home you already live in, inside and out. Cabinets, decks, sheds and small jobs too."
         />
 
         <div className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-2">

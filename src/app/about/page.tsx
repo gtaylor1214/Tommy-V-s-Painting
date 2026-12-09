@@ -47,8 +47,8 @@ export default function AboutPage() {
           <Reveal delay={80} className="flex flex-col gap-6">
             <h2 className="text-h2">Painting homes the way we&apos;d want our own painted</h2>
             <p className="text-muted-foreground">
-              We&apos;ve painted plenty of custom homes and new builds. Today most of our work is repainting homes people already live
-              in, inside and out, along with cabinets, decks, sheds, fences and remodels.
+              We&apos;ve painted plenty of custom homes and new builds. Now we&apos;re bringing that same standard to homeowners:
+              repainting the houses people already live in, inside and out, along with cabinets, decks, sheds, fences and remodels.
             </p>
             <p className="text-muted-foreground">
               You get painters who show up, communicate clearly and treat your home with care. And because the business is

@@ -46,7 +46,7 @@ export type ServiceKey =
   | "decks-fences"
   | "small-jobs";
 
-/** focus = residential repaints, the heart of the business. The rest are offered too. */
+/** focus = residential repaints, the work the business wants more of. The rest are offered too. */
 export const services: {
   key: ServiceKey;
   title: string;
@@ -62,7 +62,7 @@ export const services: {
     title: "Interior repaints",
     tier: "focus",
     short: "One room or the whole house. Walls, ceilings, trim and doors, with sharp lines and furniture put back where it was.",
-    body: "Most of our work is repainting homes people already live in, so we work like guests: floors covered, furniture moved and protected, nail holes and cracks patched, and the place picked up at the end of every day. You get clean lines where the wall meets the ceiling and trim that looks brand new.",
+    body: "Repainting a home people live in is different from painting a new build, so we work like guests: floors covered, furniture moved and protected, nail holes and cracks patched, and the place picked up at the end of every day. You get clean lines where the wall meets the ceiling and trim that looks brand new.",
     points: ["Walls, ceilings and accent walls", "Trim, baseboards and doors", "Patching, sanding and caulking", "Color changes and whole-house refreshes"],
     sms: "Hello, I'm interested in a quote for interior painting.",
   },
@@ -89,7 +89,7 @@ export const services: {
     title: "Custom homes and new builds",
     tier: "more",
     short: "Full interior and exterior painting for custom homes and new construction, on the builder's schedule.",
-    body: "Repaints are the focus, but we also paint custom homes and new builds, and it shows in the details. Builders and homeowners get someone who keeps to the schedule, works cleanly around the other trades and finishes to a high standard.",
+    body: "Custom homes and new builds are where we've built our standards, and it shows in the details. Builders and homeowners get someone who keeps to the schedule, works cleanly around the other trades and finishes to a high standard.",
     points: ["Interior and exterior packages", "High-end finishes for custom homes", "Works around builder schedules", "Clean, consistent results"],
     sms: "Hello, I'm interested in a quote for painting a custom home or new build.",
   },
