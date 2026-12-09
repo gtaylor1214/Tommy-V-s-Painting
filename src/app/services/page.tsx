@@ -14,7 +14,7 @@ import { cn } from "@/lib/utils";
 export const metadata = pageMeta({
   title: "Painting Services in Grand Junction, CO | Tommy V's Painting",
   description:
-    "Interior and exterior painting, cabinets, decks and fences, remodels, new construction and custom homes in the Grand Junction area. Free estimates.",
+    "Interior and exterior house repaints in the Grand Junction area, plus cabinets, custom homes and new builds, remodels, decks, sheds, fences and small jobs. Free estimates.",
   path: "/services/",
   og: "services",
 });
@@ -23,9 +23,8 @@ export default function ServicesPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Services"
         title="House painting services"
-        intro="From a single room to a whole-house exterior, here's what Tommy V's Painting can do for your home in the Grand Junction area."
+        intro="Repainting lived-in homes is the heart of the business. Tommy also paints custom homes and new builds, cabinets, decks, sheds, fences and the small jobs in between."
       />
       <nav aria-label="Services on this page" className="container-site -mt-8 mb-8">
         <ul className="flex flex-wrap gap-2">
@@ -46,6 +45,11 @@ export default function ServicesPage() {
               <span className={cn("flex size-16 items-center justify-center rounded-[var(--radius-card)]", i % 2 === 0 ? "bg-background text-accent-text shadow-soft" : "bg-surface text-accent-text")}>
                 <ServiceIcon name={s.key} className="size-8" />
               </span>
+              {s.tier === "focus" && (
+                <span className="-mb-2 inline-flex w-fit rounded-full bg-primary px-3 py-1 font-heading text-[13px] font-semibold text-primary-foreground">
+                  Our main focus
+                </span>
+              )}
               <h2 id={`${s.key}-title`} className="text-h2">
                 {s.title}
               </h2>

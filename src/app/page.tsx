@@ -1,4 +1,5 @@
 import { Hero } from "@/components/site/sections/hero";
+import { ServicesTicker } from "@/components/site/sections/services-ticker";
 import { TrustStrip } from "@/components/site/sections/trust-strip";
 import { ServicesGrid } from "@/components/site/sections/services-grid";
 import { Process } from "@/components/site/sections/process";
@@ -14,7 +15,7 @@ import { services, site } from "@/lib/site";
 export const metadata = pageMeta({
   title: "Grand Junction House Painting | Tommy V's Painting",
   description:
-    "House painting in Grand Junction, CO: interior, exterior, cabinets, decks, remodels and new construction. Call, text or request a free estimate.",
+    "Interior and exterior house repaints in Grand Junction, CO, plus cabinets, custom homes, decks and sheds. Call, text or request a free estimate.",
   path: "/",
   og: "home",
 });
@@ -40,12 +41,13 @@ export default function Home() {
     <>
       <JsonLd data={business} />
       <Hero />
+      <ServicesTicker />
       <TrustStrip />
       <ServicesGrid />
-      <Process />
-      <WorkPreview />
-      <AboutPreview />
       <Reviews />
+      <WorkPreview />
+      <Process />
+      <AboutPreview />
       <FaqSection />
       <CtaBand />
     </>

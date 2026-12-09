@@ -8,7 +8,7 @@ export const faqs: Faq[] = [
   },
   {
     q: "What kinds of painting do you do?",
-    a: "Every kind of residential painting: interior and exterior, cabinets, decks, fences and sheds, remodels, and new construction and custom homes.",
+    a: "Mostly interior and exterior repaints of homes people live in. Tommy also paints custom homes and new builds, cabinets, remodels, decks, sheds and fences, and small jobs like front doors, railings and touch-ups.",
   },
   {
     q: "What areas do you serve?",
@@ -21,7 +21,7 @@ export const faqs: Faq[] = [
   },
   {
     q: "Do you work with builders and custom-home clients?",
-    a: "Yes. New construction and custom homes are a big part of Tommy's work, inside and out.",
+    a: "Yes. Repaints are the main focus, but Tommy does excellent work on custom homes and new construction too, inside and out.",
   },
   {
     q: "Are you licensed and insured?",
@@ -31,6 +31,15 @@ export const faqs: Faq[] = [
   {
     q: "How soon can you start, and how long does a job take?",
     a: "[Client to provide: typical lead time and job length]",
+    placeholder: true,
+  },
+  {
+    q: "Do you take on small jobs?",
+    a: "Yes. A front door, a garage door, one room or touch-ups before you sell are all worth a call or text.",
+  },
+  {
+    q: "Do you paint commercial buildings?",
+    a: "[Client to provide: whether Tommy takes commercial work]",
     placeholder: true,
   },
   {

@@ -10,7 +10,6 @@ export function FaqSection() {
       <div className="container-site grid grid-cols-1 gap-12 lg:grid-cols-[1fr_1.6fr] lg:gap-16">
         <SectionHeading
           id="faq-title"
-          eyebrow="FAQ"
           title="Questions homeowners ask"
           intro={
             <p>

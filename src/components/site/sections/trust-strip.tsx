@@ -1,12 +1,11 @@
 import { HandshakeIcon, HomeIcon, MapPinIcon, PaintRollerIcon } from "lucide-react";
-import { site } from "@/lib/site";
 import { Reveal } from "../reveal";
 
 const items = [
-  { icon: HandshakeIcon, title: "Work with the owner", body: "Tommy handles your project himself." },
-  { icon: PaintRollerIcon, title: "Careful prep", body: "Your home protected, surfaces patched, clean edges." },
-  { icon: HomeIcon, title: "Every kind of painting", body: "Homes, remodels and new builds." },
-  { icon: MapPinIcon, title: "Local to Grand Junction", body: `Serving the ${site.region}.` },
+  { icon: HandshakeIcon, title: "You deal with Tommy", body: "The owner quotes it, paints it and answers the phone." },
+  { icon: PaintRollerIcon, title: "Prep comes first", body: "Floors covered, holes patched, edges cut by hand." },
+  { icon: HomeIcon, title: "Repaints are the focus", body: "Homes people live in, treated that way." },
+  { icon: MapPinIcon, title: "Local to the valley", body: "Based in Grand Junction, serving the surrounding area." },
 ];
 
 export function TrustStrip() {

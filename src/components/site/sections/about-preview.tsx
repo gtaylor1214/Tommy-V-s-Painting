@@ -9,7 +9,7 @@ import { Sunburst } from "../sunburst";
 
 export function AboutPreview() {
   return (
-    <section className="section-y bg-surface" aria-labelledby="about-title">
+    <section className="section-y" aria-labelledby="about-title">
       <div className="container-site grid grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-16">
         <Reveal className="relative">
           <Sunburst className="absolute -top-16 left-1/2 h-32 w-64 -translate-x-1/2" rays={10} />
@@ -22,13 +22,12 @@ export function AboutPreview() {
         <Reveal delay={80} className="flex flex-col gap-6">
           <SectionHeading
             id="about-title"
-            eyebrow="About Tommy"
             title="A painter you deal with directly"
             intro={
               <>
                 <p>
-                  Tommy V&apos;s Painting is owned and run by {site.owner}. Tommy paints new homes for builders, and he
-                  brings that same builder-grade standard to homeowners for every kind of painting project, big or small.
+                  Tommy V&apos;s Painting is owned and run by {site.owner}. He has painted plenty of custom homes and new builds,
+                  and he brings that same standard to repainting the house you already live in.
                 </p>
                 <p className="mt-4">
                   When you call, you talk to Tommy. He looks at your project, gives you the estimate, and does the work.

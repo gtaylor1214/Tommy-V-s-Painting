@@ -14,8 +14,7 @@ export function Process() {
       <div className="container-site">
         <SectionHeading
           id="process-title"
-          eyebrow="How it works"
-          title="Four simple steps to a fresh coat"
+          title="How a job goes"
           align="center"
         />
         <div className="relative mt-12">

@@ -5,7 +5,7 @@ import { ClientPlaceholder } from "../placeholder";
 import { Reveal } from "../reveal";
 import { SectionHeading } from "../section-heading";
 
-const tiles = ["Exterior painting", "Interior painting", "Cabinets"];
+const tiles = ["Exterior repaint", "Interior repaint", "Cabinets"];
 
 export function WorkPreview() {
   return (
@@ -14,7 +14,6 @@ export function WorkPreview() {
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <SectionHeading
             id="work-title"
-            eyebrow="Our work"
             title="Recent projects"
             intro="Before and after photos from real Tommy V's jobs around Grand Junction."
           />

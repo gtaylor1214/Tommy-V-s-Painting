@@ -171,6 +171,27 @@ export function EstimateForm({ defaultService }: { defaultService?: string }) {
         />
       </div>
 
+      <div className="flex flex-col gap-2">
+        <Label htmlFor={`${id}-source`} className={label}>
+          How did you hear about us?
+        </Label>
+        <select
+          id={`${id}-source`}
+          name="heard_about_us"
+          defaultValue=""
+          className={cn(field, "w-full appearance-none border bg-[url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%231F3442%22 stroke-width=%222%22><path d=%22m6 9 6 6 6-6%22/></svg>')] bg-[length:20px] bg-[right_16px_center] bg-no-repeat pr-12")}
+        >
+          <option value="">Choose one (optional)</option>
+          <option>Friend, family or neighbor</option>
+          <option>Google search</option>
+          <option>Saw the truck or a yard sign</option>
+          <option>Facebook or Nextdoor</option>
+          <option>Worked with Tommy before</option>
+          <option>Builder or contractor</option>
+          <option>Something else</option>
+        </select>
+      </div>
+
       <fieldset className="flex flex-col gap-3">
         <legend className={cn(label, "mb-3")}>Best way to reach you</legend>
         <div className="flex flex-wrap gap-3">

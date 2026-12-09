@@ -7,7 +7,7 @@ export const site = {
   email: "tommyvrielynck@gmail.com",
   region: "Grand Junction, Colorado area",
   description:
-    "House painting in the Grand Junction, Colorado area: interior, exterior, cabinets, decks and fences, remodels and new construction. Request a free estimate from Tommy V's Painting.",
+    "Interior and exterior house repaints in the Grand Junction, Colorado area, plus cabinets, custom homes, decks, sheds and more. Request a free estimate from Tommy V's Painting.",
 };
 
 export function smsHref(body = "Hi Tommy, I'd like an estimate for a painting project.") {
@@ -21,56 +21,79 @@ export const navLinks = [
   { href: "/faq/", label: "FAQ" },
 ];
 
-export type ServiceKey = "interior" | "exterior" | "cabinets" | "decks-fences" | "remodels" | "new-construction";
+export type ServiceKey =
+  | "interior"
+  | "exterior"
+  | "cabinets"
+  | "new-construction"
+  | "remodels"
+  | "decks-fences"
+  | "small-jobs";
 
+/** focus = residential repaints, the heart of the business. The rest are offered too. */
 export const services: {
   key: ServiceKey;
   title: string;
+  tier: "focus" | "more";
   short: string;
   body: string;
   points: string[];
 }[] = [
   {
     key: "interior",
-    title: "Interior painting",
-    short: "Walls, ceilings, trim and doors, with careful prep and crisp, clean lines.",
-    body: "Fresh paint makes a room feel new. We protect your floors and furniture, patch and prep the surfaces, and leave clean edges and a tidy home behind.",
-    points: ["Walls and ceilings", "Trim, baseboards and doors", "Patching and surface prep", "Color changes and refreshes"],
+    title: "Interior repaints",
+    tier: "focus",
+    short: "One room or the whole house. Walls, ceilings, trim and doors, with sharp lines and furniture put back where it was.",
+    body: "Most of Tommy's work is repainting homes people already live in, so he works like a guest: floors covered, furniture moved and protected, nail holes and cracks patched, and the place picked up at the end of every day. You get clean lines where the wall meets the ceiling and trim that looks brand new.",
+    points: ["Walls, ceilings and accent walls", "Trim, baseboards and doors", "Patching, sanding and caulking", "Color changes and whole-house refreshes"],
   },
   {
     key: "exterior",
-    title: "Exterior painting",
-    short: "Siding, trim and fascia painted to stand up to high-desert sun and weather.",
-    body: "Western Colorado sun, wind and dry air are hard on paint. A well-prepped exterior coat protects your home and gives it real curb appeal.",
-    points: ["Siding and stucco", "Trim, fascia and soffits", "Scraping, caulking and prep", "Garage and entry doors"],
+    title: "Exterior repaints",
+    tier: "focus",
+    short: "Siding, stucco, trim and fascia, properly prepped so the new paint holds up to Grand Junction sun.",
+    body: "High-desert sun, wind and big temperature swings are hard on paint. A repaint only lasts if the prep is right, so Tommy washes, scrapes, sands, caulks and primes before the first coat goes on. The result protects your house and makes it look cared for from the street.",
+    points: ["Siding and stucco", "Trim, fascia and soffits", "Scraping, caulking and priming", "Front doors, garage doors and shutters"],
   },
   {
     key: "cabinets",
     title: "Cabinet painting",
-    short: "A smooth, durable new finish for kitchen and bathroom cabinets.",
-    body: "Painting cabinets is one of the biggest updates you can make to a kitchen or bath without a full remodel. Careful prep is what makes the finish last.",
+    tier: "more",
+    short: "A smooth, hard-wearing finish for kitchen and bath cabinets, without a remodel price.",
+    body: "Painted cabinets can change a kitchen more than almost anything else for the money. Doors and drawer fronts are cleaned, degreased, sanded and primed so the finish stays smooth and doesn't chip.",
     points: ["Kitchen cabinets", "Bathroom vanities", "Built-ins and shelving", "Doors and drawer fronts"],
   },
   {
-    key: "decks-fences",
-    title: "Decks, fences and sheds",
-    short: "Paint or stain for decks, fences, sheds and other outdoor wood.",
-    body: "Outdoor wood takes a beating in the high desert. A fresh coat of paint or stain keeps it looking good and protects it from sun and snow.",
-    points: ["Deck boards and railings", "Fences and gates", "Sheds and outbuildings", "Paint or stain"],
+    key: "new-construction",
+    title: "Custom homes and new builds",
+    tier: "more",
+    short: "Full interior and exterior painting for custom homes and new construction, on the builder's schedule.",
+    body: "Repaints are the focus, but Tommy also paints custom homes and new builds, and it shows in the details. Builders and homeowners get someone who keeps to the schedule, works cleanly around the other trades and finishes to a high standard.",
+    points: ["Interior and exterior packages", "High-end finishes for custom homes", "Works around builder schedules", "Clean, consistent results"],
   },
   {
     key: "remodels",
     title: "Remodel painting",
-    short: "Painting that finishes your remodel: new drywall, doors, trim and touch-ups.",
-    body: "Remodels come with details: new drywall, doors and trim that need to match. We fit into your project timeline so the whole space looks finished.",
+    tier: "more",
+    short: "New drywall, doors and trim painted to match, so the remodel actually looks finished.",
+    body: "Remodels leave new drywall, new doors and new trim that all need to match the rest of the house. Tommy fits into your contractor's timeline and blends old and new.",
     points: ["New and patched drywall", "Interior and exterior doors", "Trim and millwork", "Fits your contractor's schedule"],
   },
   {
-    key: "new-construction",
-    title: "New construction and custom homes",
-    short: "Builder-ready painting for new homes and custom builds, inside and out.",
-    body: "New construction is a big part of Tommy's work. Builders and custom-home clients get a painter who knows the schedule, works cleanly around other trades and finishes to a high standard.",
-    points: ["Full interior and exterior packages", "Premium paint for custom homes", "Works around builder schedules", "Clean, consistent finishes"],
+    key: "decks-fences",
+    title: "Decks, sheds, fences and more",
+    tier: "more",
+    short: "Paint or stain for decks, sheds, fences, pergolas and other outdoor wood.",
+    body: "Outdoor wood takes a beating out here. A fresh coat of paint or stain protects it from sun and snow and makes the whole yard look sharper.",
+    points: ["Deck boards and railings", "Sheds and outbuildings", "Fences, gates and pergolas", "Paint or stain"],
+  },
+  {
+    key: "small-jobs",
+    title: "Small jobs and touch-ups",
+    tier: "more",
+    short: "A front door, a garage door, a hallway or touch-ups before you sell. Small jobs are welcome.",
+    body: "Not every project is a whole house. If you need a front door refreshed, railings repainted, one room done or the place touched up before listing it, give Tommy a call.",
+    points: ["Front and garage doors", "Railings and handrails", "Single rooms and hallways", "Touch-ups before you sell"],
   },
 ];
 
