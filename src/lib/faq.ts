@@ -8,11 +8,11 @@ export const faqs: Faq[] = [
   },
   {
     q: "What kinds of painting do you do?",
-    a: "Interior and exterior repaints, remodel painting (cabinets, decks, doors and new drywall), custom homes and new construction, plus sheds and decks.",
+    a: "Every kind of residential painting: interior and exterior, cabinets, decks, fences and sheds, remodels, and new construction and custom homes.",
   },
   {
     q: "What areas do you serve?",
-    a: "We work in the Boulder, Colorado area. [Client to provide: list of towns served]",
+    a: "We work in the Grand Junction, Colorado area. [Client to provide: list of towns served]",
     placeholder: true,
   },
   {

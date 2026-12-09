@@ -6,16 +6,16 @@ import { CtaBand } from "@/components/site/sections/cta-band";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Our Painting Work in Boulder | Tommy V's Painting",
+  title: "Our Painting Work in Grand Junction | Tommy V's Painting",
   description:
-    "Before and after photos of interior and exterior repaints, cabinets, decks and new homes painted by Tommy V's Painting in the Boulder, Colorado area.",
+    "Before and after photos of interior and exterior painting, cabinets, decks and new homes painted by Tommy V's Painting in the Grand Junction, Colorado area.",
   path: "/our-work/",
   og: "our-work",
 });
 
 const projects = [
-  "Exterior repaint",
-  "Interior repaint",
+  "Exterior painting",
+  "Interior painting",
   "Kitchen cabinets",
   "Deck and railings",
   "New construction interior",
@@ -27,7 +27,7 @@ export default function OurWorkPage() {
     <>
       <PageHeader
         eyebrow="Our work"
-        title="Projects around Boulder"
+        title="Projects around Grand Junction"
         intro="A look at recent jobs, inside and out. Photos here are from real Tommy V's Painting projects."
       />
       <section className="pb-16 lg:pb-24" aria-label="Project gallery">

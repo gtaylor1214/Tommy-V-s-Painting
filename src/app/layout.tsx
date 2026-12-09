@@ -22,7 +22,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Boulder House Painting | Tommy V's Painting",
+    default: "Grand Junction House Painting | Tommy V's Painting",
     template: "%s | Tommy V's Painting",
   },
   description: site.description,
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
         url: "/og/default.jpg",
         width: 1200,
         height: 630,
-        alt: "Tommy V's Painting: house painting in the Boulder, Colorado area",
+        alt: "Tommy V's Painting: house painting in the Grand Junction, Colorado area",
       },
     ],
   },

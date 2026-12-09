@@ -12,9 +12,9 @@ import { pageMeta } from "@/lib/seo";
 import { services, site } from "@/lib/site";
 
 export const metadata = pageMeta({
-  title: "Boulder House Painting | Tommy V's Painting",
+  title: "Grand Junction House Painting | Tommy V's Painting",
   description:
-    "Interior and exterior house painting in the Boulder, CO area: repaints, cabinets, decks, doors and new construction. Call, text or request a free estimate.",
+    "House painting in Grand Junction, CO: interior, exterior, cabinets, decks, remodels and new construction. Call, text or request a free estimate.",
   path: "/",
   og: "home",
 });
@@ -31,7 +31,7 @@ const business = {
   image: `${site.url}/og/home.jpg`,
   founder: { "@type": "Person", name: site.owner },
   address: { "@type": "PostalAddress", addressRegion: "CO", addressCountry: "US" },
-  areaServed: { "@type": "City", name: "Boulder", containedInPlace: { "@type": "State", name: "Colorado" } },
+  areaServed: { "@type": "City", name: "Grand Junction", containedInPlace: { "@type": "State", name: "Colorado" } },
   makesOffer: services.map((s) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: s.title } })),
 };
 

@@ -12,9 +12,9 @@ import { services } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
 export const metadata = pageMeta({
-  title: "Painting Services in Boulder, CO | Tommy V's Painting",
+  title: "Painting Services in Grand Junction, CO | Tommy V's Painting",
   description:
-    "Interior and exterior repaints, cabinet and remodel painting, custom homes and new construction, sheds and decks in the Boulder area. Free estimates.",
+    "Interior and exterior painting, cabinets, decks and fences, remodels, new construction and custom homes in the Grand Junction area. Free estimates.",
   path: "/services/",
   og: "services",
 });
@@ -25,7 +25,7 @@ export default function ServicesPage() {
       <PageHeader
         eyebrow="Services"
         title="House painting services"
-        intro="From a single room to a whole-house exterior, here's what Tommy V's Painting can do for your home in the Boulder area."
+        intro="From a single room to a whole-house exterior, here's what Tommy V's Painting can do for your home in the Grand Junction area."
       />
       <nav aria-label="Services on this page" className="container-site -mt-8 mb-8">
         <ul className="flex flex-wrap gap-2">
@@ -43,7 +43,7 @@ export default function ServicesPage() {
         <section key={s.key} id={s.key} aria-labelledby={`${s.key}-title`} className={cn("section-y scroll-mt-28", i % 2 === 0 ? "bg-surface" : "bg-background")}>
           <div className="container-site grid grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-16">
             <Reveal className={cn("flex flex-col gap-6", i % 2 === 1 && "lg:order-2")}>
-              <span className={cn("flex size-16 items-center justify-center rounded-[var(--radius-card)]", i === 0 ? "bg-primary text-primary-foreground" : "bg-background text-accent-text shadow-soft")}>
+              <span className={cn("flex size-16 items-center justify-center rounded-[var(--radius-card)]", i % 2 === 0 ? "bg-background text-accent-text shadow-soft" : "bg-surface text-accent-text")}>
                 <ServiceIcon name={s.key} className="size-8" />
               </span>
               <h2 id={`${s.key}-title`} className="text-h2">

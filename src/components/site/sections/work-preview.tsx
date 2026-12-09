@@ -5,7 +5,7 @@ import { ClientPlaceholder } from "../placeholder";
 import { Reveal } from "../reveal";
 import { SectionHeading } from "../section-heading";
 
-const tiles = ["Exterior repaint", "Interior repaint", "Cabinets"];
+const tiles = ["Exterior painting", "Interior painting", "Cabinets"];
 
 export function WorkPreview() {
   return (
@@ -16,7 +16,7 @@ export function WorkPreview() {
             id="work-title"
             eyebrow="Our work"
             title="Recent projects"
-            intro="Before and after photos from real Tommy V's jobs around Boulder."
+            intro="Before and after photos from real Tommy V's jobs around Grand Junction."
           />
           <Link href="/our-work/" className={buttonVariants({ variant: "outline" })}>
             See all work

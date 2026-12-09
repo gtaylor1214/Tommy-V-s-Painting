@@ -7,9 +7,9 @@ import { pageMeta } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export const metadata = pageMeta({
-  title: "About Tommy Vrielynck | Tommy V's Painting, Boulder",
+  title: "About Tommy Vrielynck | Tommy V's Painting, Grand Junction",
   description:
-    "Meet Tommy Vrielynck, owner of Tommy V's Painting. Builder-grade house painting for Boulder-area homeowners, and you deal with Tommy directly.",
+    "Meet Tommy Vrielynck, owner of Tommy V's Painting. Builder-grade house painting for Grand Junction homeowners, and you deal with Tommy directly.",
   path: "/about/",
   og: "about",
 });
@@ -48,7 +48,7 @@ export default function AboutPage() {
             <h2 className="text-h2">Painting homes the way he&apos;d want his own painted</h2>
             <p className="text-muted-foreground">
               Much of Tommy&apos;s work has been painting new homes for builders. Now he&apos;s taking on more work directly for
-              homeowners: repainting the homes people already live in, refreshing cabinets and doors, and finishing remodels.
+              homeowners: interiors and exteriors, cabinets, decks and fences, and finishing remodels.
             </p>
             <p className="text-muted-foreground">
               Homeowners get a painter who shows up, communicates clearly and treats their home with care. And because Tommy

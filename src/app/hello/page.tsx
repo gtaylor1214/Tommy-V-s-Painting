@@ -8,7 +8,7 @@ import { services, site, smsHref } from "@/lib/site";
 
 export const metadata = pageMeta({
   title: "Thanks for Scanning | Tommy V's Painting",
-  description: "Get a free house painting estimate from Tommy V's Painting in the Boulder, Colorado area.",
+  description: "Get a free house painting estimate from Tommy V's Painting in the Grand Junction, Colorado area.",
   path: "/hello/",
   noindex: true,
 });

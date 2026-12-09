@@ -7,7 +7,7 @@ import { pageMeta } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export const metadata = pageMeta({
-  title: "House Painting FAQ | Tommy V's Painting, Boulder CO",
+  title: "House Painting FAQ | Tommy V's Painting, Grand Junction",
   description:
     "Answers to common questions about house painting with Tommy V's Painting: free estimates, services, paint, service area and getting ready for painting day.",
   path: "/faq/",

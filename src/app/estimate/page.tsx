@@ -8,7 +8,7 @@ import { site } from "@/lib/site";
 export const metadata = pageMeta({
   title: "Get a Free Painting Estimate | Tommy V's Painting",
   description:
-    "Request a free house painting estimate in the Boulder, CO area. Tell us about your interior, exterior, cabinet or deck project, or call or text 303-717-6987.",
+    "Request a free house painting estimate in the Grand Junction, CO area. Tell us about your interior, exterior, cabinet or deck project, or call or text 303-717-6987.",
   path: "/estimate/",
   og: "estimate",
 });

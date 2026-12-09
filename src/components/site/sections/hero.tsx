@@ -17,7 +17,7 @@ export function Hero() {
               Serving homeowners in the {site.region}
             </p>
             <h1 className="text-display max-w-xl">
-              Boulder house painting,{" "}
+              Grand Junction house painting,{" "}
               <span className="relative whitespace-nowrap">
                 <span className="relative z-10">inside and out</span>
                 <span aria-hidden="true" className="absolute inset-x-0 bottom-1 z-0 h-3 rounded-full bg-primary/70 lg:bottom-2 lg:h-4" />
@@ -25,7 +25,7 @@ export function Hero() {
               .
             </h1>
             <p className="max-w-lg text-[19px] leading-[30px] text-muted-foreground">
-              Interior and exterior repaints, cabinets, decks and doors, done with careful prep and clean lines. You work with
+              Interior, exterior, cabinets, decks, remodels and new homes. Every kind of painting, done with careful prep and clean lines. You work with
               Tommy directly, from your first call to the final coat.
             </p>
             <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">

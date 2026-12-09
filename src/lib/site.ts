@@ -5,9 +5,9 @@ export const site = {
   phoneDisplay: "303-717-6987",
   phoneHref: "tel:+13037176987",
   email: "tommyvrielynck@gmail.com",
-  region: "Boulder, Colorado area",
+  region: "Grand Junction, Colorado area",
   description:
-    "Interior and exterior house painting in the Boulder, Colorado area. Repaints, cabinets, decks, doors and new construction. Request a free estimate from Tommy V's Painting.",
+    "House painting in the Grand Junction, Colorado area: interior, exterior, cabinets, decks and fences, remodels and new construction. Request a free estimate from Tommy V's Painting.",
 };
 
 export function smsHref(body = "Hi Tommy, I'd like an estimate for a painting project.") {
@@ -21,7 +21,7 @@ export const navLinks = [
   { href: "/faq/", label: "FAQ" },
 ];
 
-export type ServiceKey = "repaints" | "remodel" | "new-construction" | "sheds-decks";
+export type ServiceKey = "interior" | "exterior" | "cabinets" | "decks-fences" | "remodels" | "new-construction";
 
 export const services: {
   key: ServiceKey;
@@ -31,51 +31,46 @@ export const services: {
   points: string[];
 }[] = [
   {
-    key: "repaints",
-    title: "Interior and exterior repaints",
-    short:
-      "Fresh color inside and out for the home you already love, with careful prep and clean lines.",
-    body: "Colorado sun and dry air are hard on paint. A repaint protects your siding and trim and makes rooms feel new again. We handle the prep, protect your floors and furniture, and leave the place clean.",
-    points: [
-      "Interior walls, ceilings and trim",
-      "Exterior siding, trim and fascia",
-      "Surface prep, patching and caulking",
-      "Color changes and refreshes",
-    ],
+    key: "interior",
+    title: "Interior painting",
+    short: "Walls, ceilings, trim and doors, with careful prep and crisp, clean lines.",
+    body: "Fresh paint makes a room feel new. We protect your floors and furniture, patch and prep the surfaces, and leave clean edges and a tidy home behind.",
+    points: ["Walls and ceilings", "Trim, baseboards and doors", "Patching and surface prep", "Color changes and refreshes"],
   },
   {
-    key: "remodel",
+    key: "exterior",
+    title: "Exterior painting",
+    short: "Siding, trim and fascia painted to stand up to high-desert sun and weather.",
+    body: "Western Colorado sun, wind and dry air are hard on paint. A well-prepped exterior coat protects your home and gives it real curb appeal.",
+    points: ["Siding and stucco", "Trim, fascia and soffits", "Scraping, caulking and prep", "Garage and entry doors"],
+  },
+  {
+    key: "cabinets",
+    title: "Cabinet painting",
+    short: "A smooth, durable new finish for kitchen and bathroom cabinets.",
+    body: "Painting cabinets is one of the biggest updates you can make to a kitchen or bath without a full remodel. Careful prep is what makes the finish last.",
+    points: ["Kitchen cabinets", "Bathroom vanities", "Built-ins and shelving", "Doors and drawer fronts"],
+  },
+  {
+    key: "decks-fences",
+    title: "Decks, fences and sheds",
+    short: "Paint or stain for decks, fences, sheds and other outdoor wood.",
+    body: "Outdoor wood takes a beating in the high desert. A fresh coat of paint or stain keeps it looking good and protects it from sun and snow.",
+    points: ["Deck boards and railings", "Fences and gates", "Sheds and outbuildings", "Paint or stain"],
+  },
+  {
+    key: "remodels",
     title: "Remodel painting",
-    short:
-      "Cabinets, decks, doors and rooms that need a new look as part of a remodel or refresh.",
-    body: "Remodels come with details: cabinet doors, new drywall, doors and trim that need to match. We fit into your project timeline and finish the painting so the whole space looks complete.",
-    points: [
-      "Kitchen and bathroom cabinets",
-      "Interior and exterior doors",
-      "Decks and railings",
-      "New drywall and patched areas",
-    ],
+    short: "Painting that finishes your remodel: new drywall, doors, trim and touch-ups.",
+    body: "Remodels come with details: new drywall, doors and trim that need to match. We fit into your project timeline so the whole space looks finished.",
+    points: ["New and patched drywall", "Interior and exterior doors", "Trim and millwork", "Fits your contractor's schedule"],
   },
   {
     key: "new-construction",
-    title: "Custom homes and new construction",
-    short:
-      "Builder-ready painting for new homes and custom builds, inside and out.",
-    body: "New construction is a big part of Tommy's work. Builders and custom-home clients get a painter who knows the schedule, works cleanly around other trades, and finishes to a high standard.",
-    points: [
-      "Full interior and exterior packages",
-      "Premium paint for custom homes",
-      "Works around builder schedules",
-      "Clean, consistent finishes",
-    ],
-  },
-  {
-    key: "sheds-decks",
-    title: "Sheds and decks",
-    short:
-      "Stain or paint for sheds, decks and outdoor structures that face the Colorado weather.",
-    body: "Outdoor wood takes a beating at altitude. A fresh coat of paint or stain on your shed or deck keeps it looking good and protects it from sun and snow.",
-    points: ["Sheds and outbuildings", "Deck boards and railings", "Fences and gates", "Paint or stain"],
+    title: "New construction and custom homes",
+    short: "Builder-ready painting for new homes and custom builds, inside and out.",
+    body: "New construction is a big part of Tommy's work. Builders and custom-home clients get a painter who knows the schedule, works cleanly around other trades and finishes to a high standard.",
+    points: ["Full interior and exterior packages", "Premium paint for custom homes", "Works around builder schedules", "Clean, consistent finishes"],
   },
 ];
 

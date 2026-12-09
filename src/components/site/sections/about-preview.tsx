@@ -28,8 +28,7 @@ export function AboutPreview() {
               <>
                 <p>
                   Tommy V&apos;s Painting is owned and run by {site.owner}. Tommy paints new homes for builders, and he
-                  brings that same builder-grade standard to homeowners: repaints, remodels and the projects you&apos;ve
-                  been putting off.
+                  brings that same builder-grade standard to homeowners for every kind of painting project, big or small.
                 </p>
                 <p className="mt-4">
                   When you call, you talk to Tommy. He looks at your project, gives you the estimate, and does the work.

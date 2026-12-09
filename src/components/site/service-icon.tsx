@@ -1,11 +1,13 @@
-import { FenceIcon, HousePlusIcon, PaintRollerIcon, PaintbrushIcon } from "lucide-react";
+import { BrushIcon, FenceIcon, HomeIcon, HousePlusIcon, PaintRollerIcon, PaintbrushIcon } from "lucide-react";
 import type { ServiceKey } from "@/lib/site";
 
 const icons = {
-  repaints: PaintRollerIcon,
-  remodel: PaintbrushIcon,
+  interior: PaintRollerIcon,
+  exterior: HomeIcon,
+  cabinets: BrushIcon,
+  "decks-fences": FenceIcon,
+  remodels: PaintbrushIcon,
   "new-construction": HousePlusIcon,
-  "sheds-decks": FenceIcon,
 } satisfies Record<ServiceKey, unknown>;
 
 export function ServiceIcon({ name, className }: { name: ServiceKey; className?: string }) {

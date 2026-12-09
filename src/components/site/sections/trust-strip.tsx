@@ -4,9 +4,9 @@ import { Reveal } from "../reveal";
 
 const items = [
   { icon: HandshakeIcon, title: "Work with the owner", body: "Tommy handles your project himself." },
-  { icon: PaintRollerIcon, title: "Interior and exterior", body: "Walls, trim, siding, cabinets and more." },
-  { icon: HomeIcon, title: "Homes, remodels, new builds", body: "Repaints are the heart of our work." },
-  { icon: MapPinIcon, title: "Local to Boulder", body: `Serving the ${site.region}.` },
+  { icon: PaintRollerIcon, title: "Careful prep", body: "Your home protected, surfaces patched, clean edges." },
+  { icon: HomeIcon, title: "Every kind of painting", body: "Homes, remodels and new builds." },
+  { icon: MapPinIcon, title: "Local to Grand Junction", body: `Serving the ${site.region}.` },
 ];
 
 export function TrustStrip() {
